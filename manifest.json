@@ -12,6 +12,7 @@
         "version": "0.20.1"
       },
       "hidden": false,
+      "updated": "2026-12-19T13:27:57Z",
       "files": [
         {
           "path": "mods/fabric-api-0.141.7+1.21.11.jar",
@@ -20,13 +21,12 @@
           "size": 2426111
         },
         {
-          "path": "mods/chunkrace-1.0.0.jar",
-          "url": "https://raw.githubusercontent.com/robingood3737-sys/minigames/56828aef76dcc742a6a92203278635f1eaa517ad/files/chunk-race/chunkrace-1.0.0.jar",
-          "sha1": "7fe23421db12ecbed0a235a96311322b5b0c9e96",
-          "size": 298506
+          "path": "mods/chunkrace-1.0.1.jar",
+          "url": "https://raw.githubusercontent.com/robingood3737-sys/minigames/112363544329fd7b75d5a9bc872cf93ea811fe56/files/chunk-race/chunkrace-1.0.1.jar",
+          "sha1": "8d4a533e21c9e1b925f9a6710e40301b9a3f5da4",
+          "size": 298608
         }
-      ],
-      "updated": "2026-12-19T12:36:23Z"
+      ]
     }
   ]
 }
