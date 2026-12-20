@@ -76,7 +76,7 @@
         "version": "0.20.1"
       },
       "hidden": false,
-      "updated": "2026-12-20T06:45:21Z",
+      "updated": "2026-12-20T06:54:46Z",
       "files": [
         {
           "path": "mods/fabric-api-0.141.7+1.21.11.jar",
@@ -86,9 +86,9 @@
         },
         {
           "path": "mods/blackhole-1.0.0.jar",
-          "url": "https://raw.githubusercontent.com/robingood3737-sys/minigames/92aaf339c306455daa7d0e5a42c51536c2f65196/files/test/blackhole-1.0.0.jar",
-          "sha1": "afb2348ca2458f2f2ddc215489e5fe876cd51092",
-          "size": 75344
+          "url": "https://raw.githubusercontent.com/robingood3737-sys/minigames/39ac7fd82e9c8154a742efdb7a32ccdc330bdc5c/files/test/blackhole-1.0.0.jar",
+          "sha1": "bee88cc22d83178c65176d6bc77b9058367c05d4",
+          "size": 77423
         }
       ]
     }
