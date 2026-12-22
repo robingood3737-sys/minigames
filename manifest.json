@@ -91,6 +91,32 @@
           "size": 77423
         }
       ]
+    },
+    {
+      "id": "rune-rubezh",
+      "name": "rune rubezh",
+      "description": "",
+      "mc": "1.21.11",
+      "loader": {
+        "type": "fabric",
+        "version": "0.20.1"
+      },
+      "hidden": false,
+      "files": [
+        {
+          "path": "mods/fabric-api-0.141.7+1.21.11.jar",
+          "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar",
+          "sha1": "e5805026aba354802b6117cc69ec483650909a73",
+          "size": 2426111
+        },
+        {
+          "path": "mods/runerubezh-mc1.21.11-1.0.0.jar",
+          "url": "https://raw.githubusercontent.com/robingood3737-sys/minigames/74582ba6bee0d92926c6b4bed2506f1c53740bd7/files/rune-rubezh/runerubezh-mc1.21.11-1.0.0.jar",
+          "sha1": "44540fa9cb2c47319eee7a8e61465c422c1c92a3",
+          "size": 3028181
+        }
+      ],
+      "updated": "2026-12-22T20:12:04Z"
     }
   ]
 }
